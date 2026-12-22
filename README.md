@@ -6,6 +6,7 @@ Ez a feladat egy többrétegű webalkalmazás Kubernetes-re történő telepít�
 
 ## 2. Projekt struktúra
 
+```text
 .
 ├── app/                # Python Flask alkalmazás (server + load-generator mód)
 ├── k8s/                # Eredeti Kubernetes YAML manifestek
@@ -15,7 +16,7 @@ Ez a feladat egy többrétegű webalkalmazás Kubernetes-re történő telepít�
 │   └── templates/      # 8 Kubernetes erőforrás sablon (ConfigMap, Deployment, Service, HPA)
 ├── deploy.sh           # Egyszerűsített telepítő/frissítő shell script (Helm)
 └── README.md
-
+```
 
 ## Architektúra
 
