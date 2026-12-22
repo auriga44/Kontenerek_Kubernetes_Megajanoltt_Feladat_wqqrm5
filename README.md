@@ -68,6 +68,6 @@ helm list -n wqqrm5--ELLENŐRZÉS
 
 helm uninstall wqqrm5-release -n wqqrm5--TÖRLÉS de maga a namespace meg fog maradni.
 
-## 10. a screenshotokat a dokumnetáció.pdf ben lehet megtalálni amit a korabbi feladatok tesztelésénél keszítettem, a sikeres működés dokumnetálásához.
+## 10. a screenshotokat a dokumnetáció.pdf ben lehet megtalálni amit a korabbi feladatok tesztelésénél keszítettem, a sikeres működés dokumnetálásához. Ezt Teamsen csatoltam, de itt is elérhető a githubon a következő hivatkozásra kattintva: [dokumentáció_2_wqqrm5.pdf](./dokumentáció_2_wqqrm5.pdf)
 
 
