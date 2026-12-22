@@ -24,7 +24,7 @@ Kliens → Nginx frontend (NodePort: 32190) → Python backend (ClusterIP: 6001)
 
 ## 3. Docker image készítése
 
-mivel a jump-on nincsen docker, ezért én mindig lemásoltam az app mappát a gépemre és ott buildeltem és pusholtam a docker hub-ra ahonnan kesöbb le tudja az pullolni a Dockerfile ha ott a jó image-t hivatkozom
+mivel a jump-on nincsen docker, ezért én mindig lemásoltam az app mappát a gépemre és ott buildeltem és pusholtam a docker hub-ra ahonnan kesöbb le tudja az pullolni a Kubernetes, ha a Deployment YAML-ben/ values.yaml ben a jó image-t hivatkozom
 
 ```bash
 scp -i .\kulcs.pem -r kube@130.127.132.205:~/wqqrm5-hf/app .
