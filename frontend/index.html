@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <title>K8s Webapp-wqqrm5</title>
+  <style>
+    body { font-family: serif; max-width: 600px; margin: 30px auto; }
+    button { padding: 8px 12px; margin-right: 6px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h1>Konténerek Beadandó házi v2 frissített változat</h1>
+  <button onclick="callApi('/api/message')">Message</button>
+  <button onclick="callApi('/api/info')">Info</button>
+  <button onclick="callApi('/api/compute')">Compute</button>
+
+  <script>
+    async function callApi(path) {
+      const out = document.getElementById('output');
+      try {
+        const res = await fetch(path);
+        const data = await res.json();
+        out.textContent = JSON.stringify(data, null, 2);
+      } catch (err) {
+        out.textContent = 'Hiba: ' + err;
+      }
+    }
+  </script>
+</body>
+</html>

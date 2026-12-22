@@ -1,0 +1,44 @@
+python:
+  image:
+    repository: molnard44/wqqrm5-app
+    tag: "2.1"
+  replicas: 2
+  resources:
+    requests:
+      cpu: "100m"
+      memory: "128Mi"
+    limits:
+      cpu: "500m"
+      memory: "256Mi"
+  hpa:
+    minReplicas: 2
+    maxReplicas: 5
+    targetCPUUtilizationPercentage: 50
+
+nginx:
+  replicas: 1
+  service:
+    type: NodePort
+    nodePort: 32190
+  resources:
+    requests:
+      cpu: "50m"
+      memory: "64Mi"
+    limits:
+      cpu: "250m"
+      memory: "128Mi"
+
+loadGenerator:
+  replicas: 1
+  resources:
+    requests:
+      cpu: "50m"
+      memory: "64Mi"
+    limits:
+      cpu: "200m"
+      memory: "128Mi"
+  config:
+    requestInterval: "2"
+    computeDuration: "5"
+    concurrentRequests: "3"
+

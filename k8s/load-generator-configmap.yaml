@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: load-generator-config
+  namespace: wqqrm5
+data:
+  BACKEND_URL: "http://python-backend:6001/api/compute"
+  REQUEST_INTERVAL: "3"
+  COMPUTE_DURATION: "2"
+  CONCURRENT_REQUESTS: "1"
